@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Museu Virtual</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Galeria do Museu Virtual</h1>
+        <p>Explore arte, história e cultura em um só lugar</p>
+    </header>
+
+    <main class="museum-container">
+        <section class="exhibit-display" id="exhibit-display">
+            <h2 id="exhibit-title">Selecione uma obra abaixo</h2>
+            
+            <div id="media-container">
+                <p class="placeholder-text">Clique em uma das obras da coleção para começar a visita.</p>
+            </div>
+
+            <p id="exhibit-description"></p>
+        </section>
+
+        <aside class="collection-menu">
+            <h3>Nossa Coleção</h3>
+            <ul id="collection-list">
+                <li onclick="loadExhibit(0)">🖼️ Obra 1: Pintura Clássica (Foto)</li>
+                <li onclick="loadExhibit(1)">🎥 Obra 2: Escultura em Detalhes (Vídeo)</li>
+                <li onclick="loadExhibit(2)">🎵 Obra 3: Melodia Histórica (Áudio)</li>
+            </ul>
+        </aside>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Museu Virtual - Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
